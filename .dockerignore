@@ -1,0 +1,11 @@
+.git
+.env*
+**/.env*
+**/node_modules
+**/dist
+**/.angular
+**/target
+backend/data
+backend/src/main/resources/static
+**/*.p12
+**/*.jks

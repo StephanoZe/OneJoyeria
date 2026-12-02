@@ -1,0 +1,7 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "disabled",
+    "files.encoding": "utf8",
+    "testing.openTesting": "openOnTestStart",
+    "testing.automaticallyOpenPeekView": "never"
+}
