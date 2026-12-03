@@ -36,7 +36,6 @@
         @if (faltan() && !contrasena) { <span class="field-error">Este campo es obligatorio.</span> }
       </div>
       <button type="submit" class="btn btn-primary" [disabled]="enviando()">{{ enviando() ? 'Entrando…' : 'Entrar' }}</button>
-      <p class="demo-note">Cuenta de prueba: usuario <code>admin</code>, contraseña <code>admin</code>.</p>
     </form>
   </section>
 </div>
